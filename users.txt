@@ -1,0 +1,2 @@
+shaxriyor,250261
+user1,password
